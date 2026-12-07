@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Photography portfolio and selected work.">
+  <title>Photography Portfolio</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="photos.js" defer></script>
+  <script src="portfolio-assets.js" defer></script>
+  <script src="script.js" defer></script>
+  <script src="masonry.js" defer></script>
+  <script src="portfolio-protection.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <a class="wordmark" href="index.html" data-name>Your Name</a>
+    <nav aria-label="Main navigation"><a href="index.html#portfolio">Portfolio</a><a data-contact hidden>Contact</a></nav>
+  </header>
+  <main id="main">
+    <section class="gallery section-shell" aria-labelledby="gallery-title">
+      <a class="back-link" href="index.html#portfolio">← All collections</a>
+      <div class="gallery-heading"><div><p class="eyebrow" id="gallery-crumb">Portfolio</p><h1 id="gallery-title">Collection</h1></div><span class="section-note" id="photo-count"></span></div>
+      <div class="gallery-empty" id="gallery-status" role="status">Loading photographs…</div>
+      <noscript><p>Please enable JavaScript to view the photographs.</p></noscript>
+      <div class="photo-grid" id="photo-grid"></div>
+      <dialog class="lightbox" id="lightbox" aria-label="Photograph viewer">
+        <button class="lightbox-close" type="button" aria-label="Close viewer" autofocus>×</button>
+        <button class="lightbox-prev" type="button" aria-label="Previous photograph">‹</button>
+        <figure class="lightbox-figure"><img id="lightbox-image" alt=""></figure>
+        <button class="lightbox-next" type="button" aria-label="Next photograph">›</button>
+        <p class="lightbox-count" aria-live="polite"></p>
+      </dialog>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div><span class="footer-name" data-name>Your Name</span><span class="footer-label">Photography</span></div>
+    <a data-contact hidden>Get in touch ↗</a>
+    <p>© <span data-name>Your Name</span>. All rights reserved.</p>
+  </footer>
+</body>
+</html>

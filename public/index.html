@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Photography portfolio and selected work.">
+  <title>Photography Portfolio</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="photos.js" defer></script>
+  <script src="covers.js" defer></script>
+  <script src="portfolio-assets.js" defer></script>
+  <script src="script.js" defer></script>
+  <script src="portfolio-protection.js" defer></script>
+</head>
+<body class="home-page">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <a class="wordmark" href="index.html" data-name>Your Name</a>
+    <nav aria-label="Main navigation"><a href="index.html#portfolio">Portfolio</a><a data-contact hidden>Contact</a></nav>
+  </header>
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-shade"></div>
+      <div class="hero-content"><p class="eyebrow">Photography</p><h1 id="hero-title" data-name>Your Name</h1><a class="hero-link" href="#portfolio">Explore portfolio ↓</a></div>
+      <span class="hero-index" aria-hidden="true">Selected work / 01—06</span>
+    </section>
+    <section class="portfolio section-shell" id="portfolio" aria-labelledby="portfolio-title">
+      <div class="section-heading"><div><p class="eyebrow">Selected work</p><h2 id="portfolio-title">Portfolio</h2></div><span class="section-note">Six collections</span></div>
+      <div class="portfolio-grid">
+      <a class="portfolio-card" href="gallery.html?category=portraits">
+        <div class="card-image card-empty" data-cover="portraits"><span class="empty-index" aria-hidden="true">01</span><span class="empty-caption">Images coming soon</span></div>
+        <div class="card-meta"><span class="card-number">01</span><h3>Portraits</h3><span class="card-arrow" aria-hidden="true">↗</span></div>
+      </a>
+      <a class="portfolio-card" href="gallery.html?category=studio">
+        <div class="card-image card-empty" data-cover="studio"><span class="empty-index" aria-hidden="true">02</span><span class="empty-caption">Images coming soon</span></div>
+        <div class="card-meta"><span class="card-number">02</span><h3>Studio Sessions</h3><span class="card-arrow" aria-hidden="true">↗</span></div>
+      </a>
+      <a class="portfolio-card" href="gallery.html?category=couples">
+        <div class="card-image card-empty" data-cover="couples"><span class="empty-index" aria-hidden="true">03</span><span class="empty-caption">Images coming soon</span></div>
+        <div class="card-meta"><span class="card-number">03</span><h3>Couple Sessions</h3><span class="card-arrow" aria-hidden="true">↗</span></div>
+      </a>
+      <a class="portfolio-card" href="gallery.html?category=reportage">
+        <div class="card-image card-empty" data-cover="reportage"><span class="empty-index" aria-hidden="true">04</span><span class="empty-caption">Images coming soon</span></div>
+        <div class="card-meta"><span class="card-number">04</span><h3>Reportage</h3><span class="card-arrow" aria-hidden="true">↗</span></div>
+      </a>
+      <a class="portfolio-card" href="gallery.html?category=street">
+        <div class="card-image card-empty" data-cover="street"><span class="empty-index" aria-hidden="true">05</span><span class="empty-caption">Images coming soon</span></div>
+        <div class="card-meta"><span class="card-number">05</span><h3>Street Photography</h3><span class="card-arrow" aria-hidden="true">↗</span></div>
+      </a>
+      <a class="portfolio-card" href="gallery.html?category=birthdays">
+        <div class="card-image card-empty" data-cover="birthdays"><span class="empty-index" aria-hidden="true">06</span><span class="empty-caption">Images coming soon</span></div>
+        <div class="card-meta"><span class="card-number">06</span><h3>Birthdays</h3><span class="card-arrow" aria-hidden="true">↗</span></div>
+      </a>
+      </div>
+    </section>
+    <noscript><p class="section-shell">Please enable JavaScript to view the photographs.</p></noscript>
+  </main>
+  <footer class="site-footer">
+    <div><span class="footer-name" data-name>Your Name</span><span class="footer-label">Photography</span></div>
+    <a data-contact hidden>Get in touch ↗</a>
+    <p>© <span data-name>Your Name</span>. All rights reserved.</p>
+  </footer>
+</body>
+</html>
