@@ -98,12 +98,6 @@ window.PORTFOLIO = {
   ],
   "couples": [
     "IMG_0000.JPG.webp",
-    "IMG_7335.JPG.webp",
-    "IMG_7343.JPG.webp",
-    "IMG_7346.JPG.webp",
-    "IMG_7349.JPG.webp",
-    "IMG_7363.JPG.webp",
-    "IMG_7368.JPG.webp",
     "IMG_7369.JPG.webp",
     "IMG_7391.JPG.webp",
     "IMG_7401.JPG.webp",
